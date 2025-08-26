@@ -1,0 +1,32 @@
+{
+  "name": "mernapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@react-google-maps/api": "^2.20.5",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.13.0",
+    "mongoose": "^8.10.0",
+    "multer": "^2.0.1",
+    "react-toastify": "^11.0.3"
+  },
+  "devDependencies": {
+    "chai": "^5.2.1",
+    "chromedriver": "^138.0.5",
+    "mocha": "^11.7.1",
+    "nodemon": "^3.1.9",
+    "selenium-webdriver": "^4.34.0"
+  }
+}
